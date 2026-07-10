@@ -1,1 +1,11 @@
 packages: .
+
+-- amazonka 2.0 (Feb 2023) has base <4.19 on Hackage, excluding GHC >=9.8
+-- TODO remove allow-newer once amazonka 2.1 is released
+if impl(ghc >= 9.8)
+  allow-newer:
+    amazonka:base,
+    amazonka-core:base,
+    amazonka-s3:base,
+    amazonka-sso:base,
+    amazonka-sts:base
